@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa name="Vélez-Málaga a Peñas Blancas-Estepona" number="19">
+    <track>
+        <length units="km">210.8</length>
+        <height units="m">11</height>
+        <start-point>
+            <city-name>VÉLEZ-MÁLAGA</city-name>
+            <point longitude="10" latitude="12" altitude="23" distance-to-start="NaN"></point>
+        </start-point>
+        <end-point>
+            <city-name>PEÑAS BLANCAS. ESTEPONA</city-name>
+            <point longitude="16" latitude="15" altitude="12" distance-to-start="NaN"></point>
+        </end-point>
+        <route>
+            <point longitude="12" latitude="13" altitude="20" distance-to-start="10">Punto con nombre</point>
+            <milestone type="sprint">
+                <point longitude="12.5" latitude="14" altitude="18" distance-to-start="20">Hito 1</point>
+            </milestone>
+            <point longitude="14" latitude="15" altitude="14" distance-to-start="150"></point>
+            <point longitude="16" latitude="15" altitude="13" distance-to-start="200"></point>
+        </route>
+    </track>
+    <date format="DD/MM/YYYY">11/09/2026</date>
+    <winner>
+        <name>Edward Dunbar</name>
+        <mean-speed units="km/h">45.3</mean-speed>
+        <time format="HH:MM:SS">05:00:54</time>
+    </winner>
+    <type>plain</type>
+    <bibliography>
+        <bibliography-entry>entry1</bibliography-entry>
+    </bibliography>
+    <photo-galery>
+        <photo>test.png</photo>
+    </photo-galery>
+    <video-galery>
+        <video>test.mp4</video>
+    </video-galery>
+    <podcast-galery>
+        <podcast>test.mp3</podcast>
+    </podcast-galery>
+    <podium>
+        <podium-winner>Edward Dunbar</podium-winner>
+        <podium-finisher difference="14">Santiago Buitrago</podium-finisher>
+        <podium-finisher difference="23">Thomas Gloag</podium-finisher>
+    </podium>
+    <global-podium>
+        <podium-winner>Enric Mas</podium-winner>
+        <podium-finisher difference="00:01:37">Primoz Roglic</podium-finisher>
+        <podium-finisher difference="00:03:01">Félix Gall</podium-finisher>
+    </global-podium>
+    <team-podium>
+        <podium-winner>DECATHLON CMA CGM TEAM</podium-winner>
+        <podium-finisher difference="00:58:06">XDS ASTANA TEAM</podium-finisher>
+        <podium-finisher difference="01:09:36">GROUPAMA-FDJ UNITED</podium-finisher>
+    </team-podium>
+</etapa>

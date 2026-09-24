@@ -1,0 +1,57 @@
+<!ELEMENT etapa (track, date, winner, type, bibliography, photo-galery,
+    video-galery, podcast-galery, podium, global-podium, team-podium)>
+
+<!ELEMENT track (length, height, start-point, end-point, route)>
+<!ELEMENT length (#PCDATA)>
+<!ELEMENT height (#PCDATA)>
+<!ELEMENT start-point (city-name, point)>
+<!ELEMENT end-point (city-name, point)>
+<!ELEMENT route (point | milestone*)*>
+
+<!ELEMENT city-name (#PCDATA)>
+
+<!ELEMENT point (#PCDATA)>
+<!ELEMENT milestone (point)>
+
+<!ELEMENT date (#PCDATA)>
+
+<!ELEMENT type (#PCDATA)>
+
+<!ELEMENT bibliography (bibliography-entry+)>
+<!ELEMENT bibliography-entry (#PCDATA)>
+
+<!ELEMENT photo-galery (photo+)>
+<!ELEMENT photo (#PCDATA)>
+
+<!ELEMENT video-galery (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT podcast-galery (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+<!ELEMENT winner (name, mean-speed, time)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT mean-speed (#PCDATA)>
+<!ELEMENT time (#PCDATA)>
+
+<!ELEMENT podium (podium-winner, podium-finisher, podium-finisher)>
+<!ELEMENT global-podium (podium-winner, podium-finisher, podium-finisher)>
+<!ELEMENT team-podium (podium-winner, podium-finisher, podium-finisher)>
+<!ELEMENT podium-winner (#PCDATA)>
+<!ELEMENT podium-finisher (#PCDATA)>
+
+<!ATTLIST podium-finisher difference CDATA #REQUIRED>
+
+<!ATTLIST mean-speed units CDATA #REQUIRED>
+<!ATTLIST time format CDATA #REQUIRED>
+
+<!ATTLIST etapa name CDATA #REQUIRED number CDATA #REQUIRED>
+
+<!ATTLIST date format CDATA #REQUIRED>
+
+<!ATTLIST height units CDATA #REQUIRED>
+<!ATTLIST length units CDATA #REQUIRED>
+
+<!ATTLIST milestone type CDATA #REQUIRED>
+<!ATTLIST point longitude CDATA #REQUIRED latitude CDATA #REQUIRED
+    altitude CDATA #REQUIRED distance-to-start CDATA #REQUIRED>
