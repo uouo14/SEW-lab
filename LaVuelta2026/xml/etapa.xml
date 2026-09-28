@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE etapa SYSTEM "etapa.dtd">
-<etapa name="Vélez-Málaga a Peñas Blancas-Estepona" number="19">
+<etapa name="Vélez-Málaga a Peñas Blancas-Estepona" number="19" xmlns="http://www.uniovi.es" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
     <track>
         <length units="km">210.8</length>
-        <height units="m">11</height>
+        <height units="m">4.052</height>
         <start-point>
             <city-name>VÉLEZ-MÁLAGA</city-name>
-            <point longitude="10" latitude="12" altitude="23" distance-to-start="NaN"></point>
+            <point longitude="36.78086413720931" latitude="-4.109559201854732" altitude="10" distance-to-start="NaN"></point>
         </start-point>
         <end-point>
             <city-name>PEÑAS BLANCAS. ESTEPONA</city-name>
-            <point longitude="16" latitude="15" altitude="12" distance-to-start="NaN"></point>
+            <point longitude="36.43380934375109" latitude="-5.154517071163609" altitude="1.68" distance-to-start="NaN"></point>
         </end-point>
         <route>
             <point longitude="12" latitude="13" altitude="20" distance-to-start="10">Punto con nombre</point>
@@ -21,15 +20,17 @@
             <point longitude="16" latitude="15" altitude="13" distance-to-start="200"></point>
         </route>
     </track>
-    <date format="DD/MM/YYYY">11/09/2026</date>
+    <date-elem format="YYYY-MM-DD">2026-09-11</date-elem>
     <winner>
         <name>Edward Dunbar</name>
         <mean-speed units="km/h">45.3</mean-speed>
         <time format="HH:MM:SS">05:00:54</time>
     </winner>
-    <type>plain</type>
+    <type>LLANA</type>
     <bibliography>
         <bibliography-entry>entry1</bibliography-entry>
+        <bibliography-entry>entry2</bibliography-entry>
+        <bibliography-entry>entry3</bibliography-entry>
     </bibliography>
     <photo-galery>
         <photo>test.png</photo>
@@ -42,8 +43,8 @@
     </podcast-galery>
     <podium>
         <podium-winner>Edward Dunbar</podium-winner>
-        <podium-finisher difference="14">Santiago Buitrago</podium-finisher>
-        <podium-finisher difference="23">Thomas Gloag</podium-finisher>
+        <podium-finisher difference="00:00:14">Santiago Buitrago</podium-finisher>
+        <podium-finisher difference="00:00:23">Thomas Gloag</podium-finisher>
     </podium>
     <global-podium>
         <podium-winner>Enric Mas</podium-winner>
