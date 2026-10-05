@@ -81,6 +81,7 @@
 	</xs:element>
 
 	<xs:element name="city-name" type="xs:string" />
+	
 	<xs:element name="point">
 		<xs:complexType>
 			<xs:simpleContent>

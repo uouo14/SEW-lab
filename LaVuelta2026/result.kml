@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Vélez-Málaga</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.109559201854732,36.78086413720931,25.27162551180518</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Benajarafe</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.196980174115943,36.71607625862944,4.143051761341217</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rincón de la Victoria</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.279884983041145,36.71451367157648,2.283841306014842</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Cala del Moral</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.302408321320841,36.71660615619535,10.12902023317217</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.365841887385963,36.72224530329355,11.47529933372594</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.3698284971001,36.72242060029967,19.98588762342759</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.389301276444528,36.72263799497296,6.345053780268839</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.398141003021914,36.72197710201801,3.468090494759962</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cártama</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.415927947678234,36.719516626086,4.929533217156226</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Rodeo</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.436908972958636,36.71707374668748,9.01616659776076</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.617392069214056,36.71827158721263,50.24946183793463</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coín</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.756945845733398,36.66242042534359,190.0935207386046</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alozaina</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.864854801064922,36.72888134894805,380.2030312636177</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yunquera</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.91577604882033,36.73368103721315,696.5997507359572</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Burgo</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.94975475119497,36.78967305282414,558.6420991479782</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ronda</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.14796958204295,36.75365844039622,721.4020687494116</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.11715295640715,36.6996663792882,960.3295250335121</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>San Pedro Alcántara</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.982341254969387,36.48792963275449,19.36726360042413</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.98571825546239,36.48428527149662,27.95198822712069</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.999950070598389,36.47542269408599,19.55413611173269</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.120873789338953,36.43276974124511,15.12461508319304</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.146503804619672,36.4314286854233,29.03395618639424</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.147799849254396,36.4362192229507,62.02355039673432</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unnamed</name>
+      <Style>
+        <IconStyle>
+          <color>#ff9E8E00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.188950126618836,36.50453340991211,975.6803461543338</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de las abejas</name>
+      <Style>
+        <IconStyle>
+          <color>#ff0b8000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.927896121846182,36.74594788912925,822.9023194814916</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <description>puerto de montaña</description>
+    </Placemark>
+    <Placemark>
+      <name>Puerto del Viento</name>
+      <Style>
+        <IconStyle>
+          <color>#ff0b8000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.048587064126658,36.78869210141781,1068.844813246149</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <description>puerto de montaña</description>
+    </Placemark>
+    <Placemark>
+      <name>Estepona</name>
+      <Style>
+        <IconStyle>
+          <color>#ff0e008f</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.1473884687799,36.42284289495984,4.461248478475164</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <description>sprint</description>
+    </Placemark>
+    <Placemark>
+      <name>Peñas Blancas</name>
+      <Style>
+        <IconStyle>
+          <color>#ff0b8000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.200185078126268,36.48326274806593,1278.601602521908</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <description>puerto de montaña</description>
+    </Placemark>
+    <Placemark>
+      <name>
+            </name>
+      <Style>
+        <IconStyle>
+          <color>#ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-4.109559201854732,36.78086413720931,25.27162551180518</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>
+            </name>
+      <Style>
+        <IconStyle>
+          <color>#ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.154517071163609,36.43380934375109,1.68</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Route</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-4.109559201854732,36.78086413720931,25.27162551180518
+-4.196980174115943,36.71607625862944,4.143051761341217
+-4.279884983041145,36.71451367157648,2.283841306014842
+-4.302408321320841,36.71660615619535,10.12902023317217
+-4.365841887385963,36.72224530329355,11.47529933372594
+-4.3698284971001,36.72242060029967,19.98588762342759
+-4.389301276444528,36.72263799497296,6.345053780268839
+-4.398141003021914,36.72197710201801,3.468090494759962
+-4.415927947678234,36.719516626086,4.929533217156226
+-4.436908972958636,36.71707374668748,9.01616659776076
+-4.617392069214056,36.71827158721263,50.24946183793463
+-4.756945845733398,36.66242042534359,190.0935207386046
+-4.864854801064922,36.72888134894805,380.2030312636177
+-4.91577604882033,36.73368103721315,696.5997507359572
+-4.927896121846182,36.74594788912925,822.9023194814916
+-4.94975475119497,36.78967305282414,558.6420991479782
+-5.048587064126658,36.78869210141781,1068.844813246149
+-5.14796958204295,36.75365844039622,721.4020687494116
+-5.11715295640715,36.6996663792882,960.3295250335121
+-4.982341254969387,36.48792963275449,19.36726360042413
+-4.98571825546239,36.48428527149662,27.95198822712069
+-4.999950070598389,36.47542269408599,19.55413611173269
+-5.120873789338953,36.43276974124511,15.12461508319304
+-5.1473884687799,36.42284289495984,4.461248478475164
+-5.146503804619672,36.4314286854233,29.03395618639424
+-5.147799849254396,36.4362192229507,62.02355039673432
+-5.188950126618836,36.50453340991211,975.6803461543338
+-5.200185078126268,36.48326274806593,1278.601602521908
+</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff000000</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>
