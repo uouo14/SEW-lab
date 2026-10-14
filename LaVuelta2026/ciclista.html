@@ -5,6 +5,7 @@
     <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026:Ciclista</title>
+    <link rel="icon" href="mutimedia/favicon.png" type="image/x-icon">
 
     <meta name="author" content="Telmo Carlos Cerdeño Arévalo" />
     <meta name="description" content="ciclista.html" />
@@ -32,58 +33,89 @@
         </nav>
    </header>
 
-   <h2>Simon Dalby</h2>
+   <main>
+       <h2>Alastair Mackellar</h2>
 
-   <section>
-        <h3>Datos Personales</h3>
-        <ul>
-            <li>Nombre completo: Simon Dalby</li>
-            <li>Fecha de nacimiento: 29/01/2003</li>
-            <li>Nacionalidad: Dinamarca</li>
-            <li>Equipo: UNO-X MOBILITY/NOR</li>
-            <li>Dorsal: 132</li>
-        </ul>
+       <section>
+            <h3>Datos Personales</h3>
+            <ul>
+                <li>Nombre completo: Alastair Mackellar</li>
+                <li>Fecha de nacimiento: 20/01/2002</li>
+                <li>Nacionalidad: Australia</li>
+                <li>Equipo: EF EDUCATION - EASYPOST/USA</li>
+                <li>Dorsal: 164</li>
+            </ul>
 
-        <img src="mutimedia/simon_dalby.png" alt="Imágen de Simon Dalby" width="300" height="455" />
-    </section>
+            <picture>
+                <source media="(max-width: 768px)" srcset="mutimedia/alastair_mackellar_small.png" width="100" height="132" />
+                <source media="(max-width: 1024px)" srcset="mutimedia/alastair_mackellar_medium.png" width="200" height="303" />
+                <img src="mutimedia/alastair_mackellar.png" alt="Imágen de Alastair Mackellar" width="300" height="455" />
+            </picture>
+        </section>
 
-    <section>
-        <h3>Datos equipo</h3>
-        <ol>
-            <li>UNO-X MOBILITY/NOR</li>
-            <li>Uno-X Mobility Development Team</li>
-            <li>Uno-X Dare Development Team</li>
-            <li>Team Mascot Workwear</li>
-        </ol>
-    </section>
+        <section>
+            <h3>Datos equipo</h3>
+            <ol>
+                <li>EF EDUCATION - EASYPOST</li>
+                <li>EF Education - EasyPost</li>
+                <li>Hagens Berman Jayco</li>
+                <li>Israel Premier Tech Academy</li>
+                <li>Israel Cycling Academy</li>
+                <li>Israel Cycling Academy</li>
+            </ol>
+        </section>
 
-    <section>
-        <h3>Temporada 2025</h3>
+        <section>
+            <h3>Temporada 2025</h3>
 
-        <table>
-            <tr>
-                <th>Dato</th>
-                <th>Resultado</th>
-            </tr>
-            <tr>
-                <td>Etapas corridas</td>
-                <td>12</td>
-            </tr>
-            <tr>
-                <td>Etapas ganadas</td>
-                <td>0</td>
-            </tr>
-            <tr>
-                <td>Victorias</td>
-                <td>2</td>
-            </tr>
-            <tr>
-                <td>Podiums</td>
-                <td>6</td>
-            </tr>
-            <!-- faltan más datos de la temporada 2025 -->
-        </table>
-    </section>
-    
+            <table>
+                <tr>
+                    <th>Dato</th>
+                    <th>Resultado</th>
+                </tr>
+                <tr>
+                    <td>Etapas corridas</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td>Etapas ganadas</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>Victorias</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Podiums</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>Clasificaciones</td>
+                    <td>1</td>
+                </tr>
+            </table>
+        </section>
+        
+        <section>
+            <h3>Multimedia</h3>
+
+            <p>
+                Equipo <a href="https://www.lavuelta.es/es/equipo/EFE/ef-education-easypost">EF EDUCATION - EASYPOST/USA</a> en la Vuelta Ciclista a España 2026.
+            </p>
+            <video controls poster="mutimedia/team_photo.png">
+                <source src="mutimedia/presentation_video.mp4" type="video/mp4" />
+                <source src="mutimedia/presentation_video.webm" type="video/webm" />
+            </video>
+            <audio controls>
+                <source src="mutimedia/presentation_audio.mp3" type="audio/mpeg" />
+                <source src="mutimedia/presentation_audio.wav" type="audio/wav" />
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Telmo Carlos Cerdeño Arévalo</p>
+        <a href="mailto:UO311091@uniovi.es">UO311091@uniovi.es</a>
+    </footer>
 </body>
 </html>

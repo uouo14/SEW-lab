@@ -6,6 +6,7 @@
     <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026: Juegos</title>
+    <link rel="icon" href="mutimedia/favicon.png" type="image/x-icon">
 
     <meta name="author" content="Telmo Carlos Cerdeño Arévalo" />
     <meta name="description" content="juegos.html" />
@@ -33,156 +34,165 @@
         </nav>
     </header>
 
-    <h2>Juegos</h2>
+    <main>
+        <h2>Juegos</h2>
 
-    <h3>¿Conoces la etapa?</h3>
-    <p>Si crees que conoces la etapa, ponlo a prueba. Responde a 10 preguntas sobre la etapa para demostrar tu
-        conocimiento.</p>
+        <h3>¿Conoces la etapa?</h3>
+        <p>
+            Si crees que conoces la etapa, ponlo a prueba. Responde a 10 preguntas sobre la etapa para demostrar tu
+            conocimiento.
+        </p>
 
-    <form>
-        <fieldset>
-            <legend>
-                Etapa de Vélez-Málaga a Peñas Blancas. Estepona
-            </legend>
+        <form>
+            <fieldset>
+                <legend>
+                    Etapa de Vélez-Málaga a Peñas Blancas. Estepona
+                </legend>
 
-            <p>
-                <label for="pregunta1">1. ¿Cuál es el número de etapa?</label>
-                <input required type="number" name="number" id="pregunta1" placeholder="Número de etapa" max="21" min="1" />
-            </p>
+                <p>
+                    <label for="pregunta1">1. ¿Cuál es el número de etapa?</label>
+                    <input required type="number" name="number" id="pregunta1" placeholder="Número de etapa" max="21" min="1" />
+                </p>
 
-            <p>
-                <label for="pregunta2">2. ¿Cuánto mide la etapa?</label>
-                <input required type="number" name="length" id="pregunta2" placeholder="Distancia en km" min="1" />
-            </p>
+                <p>
+                    <label for="pregunta2">2. ¿Cuánto mide la etapa?</label>
+                    <input required type="number" name="length" id="pregunta2" placeholder="Distancia en km" min="1" />
+                </p>
 
-            <p>
-                <label for="pregunta3">3. ¿Cuándo comienza la etapa?</label>
-                <input required type="date" name="date" id="pregunta3" min="2026-01-01" max="2026-12-31" />
-            </p>
+                <p>
+                    <label for="pregunta3">3. ¿Cuándo comienza la etapa?</label>
+                    <input required type="date" name="date" id="pregunta3" min="2026-01-01" max="2026-12-31" />
+                </p>
 
-            <p>
-                <label for="pregunta4">4. ¿Desde dónde sale la etapa?</label>
-                <select required id="pregunta4" name="start">
-                    <option value="" disabled selected>Seleccione una opción</option>
-                    <option value="monaco">Mónaco</option>
-                    <option value="gruissan">Gruissan</option>
-                    <option value="andorra">Andorra la Vella</option>
-                    <option value="falset">Falset</option>
-                    <option value="alcossebre">Alcossebre</option>
-                    <option value="vall-dalba">Vall d'Alba</option>
-                    <option value="pucol">Puçol</option>
-                    <option value="la-vila-joiosa">La Vila Joiosa</option>
-                    <option value="alcaraz">Alcaraz</option>
-                    <option value="cartagena">Cartagena</option>
-                    <option value="vera">Vera</option>
-                    <option value="almunecar">Almuñécar</option>
-                    <option value="jaen">Jaén</option>
-                    <option value="palma-del-rio">Palma del Río</option>
-                    <option value="cortegana">Cortegana</option>
-                    <option value="dos-hermanas">Dos Hermanas</option>
-                    <option value="el-puerto-de-santa-maria">El Puerto de Santa María</option>
-                    <option value="velez-malaga">Vélez-Málaga</option>
-                    <option value="la-calahorra">La Calahorra</option>
-                    <option value="granada">Granada</option>
-                </select>
-            </p>
+                <p>
+                    <label for="pregunta4">4. ¿Desde dónde sale la etapa?</label>
+                    <select required id="pregunta4" name="start">
+                        <option value="" disabled selected>Seleccione una opción</option>
+                        <option value="monaco">Mónaco</option>
+                        <option value="gruissan">Gruissan</option>
+                        <option value="andorra">Andorra la Vella</option>
+                        <option value="falset">Falset</option>
+                        <option value="alcossebre">Alcossebre</option>
+                        <option value="vall-dalba">Vall d'Alba</option>
+                        <option value="pucol">Puçol</option>
+                        <option value="la-vila-joiosa">La Vila Joiosa</option>
+                        <option value="alcaraz">Alcaraz</option>
+                        <option value="cartagena">Cartagena</option>
+                        <option value="vera">Vera</option>
+                        <option value="almunecar">Almuñécar</option>
+                        <option value="jaen">Jaén</option>
+                        <option value="palma-del-rio">Palma del Río</option>
+                        <option value="cortegana">Cortegana</option>
+                        <option value="dos-hermanas">Dos Hermanas</option>
+                        <option value="el-puerto-de-santa-maria">El Puerto de Santa María</option>
+                        <option value="velez-malaga">Vélez-Málaga</option>
+                        <option value="la-calahorra">La Calahorra</option>
+                        <option value="granada">Granada</option>
+                    </select>
+                </p>
 
-            <p>
-                <label for="pregunta5">5. ¿Dónde terminó la etapa?</label>
-                <select required id="pregunta5" name="end">
-                    <option value="" disabled selected>Seleccione una opción</option>
-                    <option value="monaco">Mónaco</option>
-                    <option value="manosque">Manosque</option>
-                    <option value="font-romeu">Font-Romeu</option>
-                    <option value="andorra">Andorra la Vella</option>
-                    <option value="roquetes">Roquetes</option>
-                    <option value="castellon">Castelló de la Plana</option>
-                    <option value="valdelinares">Aramón Valdelinares</option>
-                    <option value="xeraco">Xeraco</option>
-                    <option value="alto-de-aitana">Alto de Aitana</option>
-                    <option value="elche-de-la-sierra">Elche de la Sierra</option>
-                    <option value="lorca">Lorca</option>
-                    <option value="calar-alto">Observatorio de Calar Alto</option>
-                    <option value="loja">Loja</option>
-                    <option value="sierra-de-la-pandera">Sierra de la Pandera</option>
-                    <option value="cordoba">Córdoba</option>
-                    <option value="palos-de-la-frontera">La Rábida (Palos de la Frontera)</option>
-                    <option value="sevilla">Sevilla</option>
-                    <option value="jerez-de-la-frontera">Jerez de la Frontera</option>
-                    <option value="penas-blancas">Peñas Blancas (Estepona)</option>
-                    <option value="collado-del-alguacil">Collado del Alguacil</option>
-                    <option value="granada">Granada</option>
-                </select>
-            </p>
+                <p>
+                    <label for="pregunta5">5. ¿Dónde terminó la etapa?</label>
+                    <select required id="pregunta5" name="end">
+                        <option value="" disabled selected>Seleccione una opción</option>
+                        <option value="monaco">Mónaco</option>
+                        <option value="manosque">Manosque</option>
+                        <option value="font-romeu">Font-Romeu</option>
+                        <option value="andorra">Andorra la Vella</option>
+                        <option value="roquetes">Roquetes</option>
+                        <option value="castellon">Castelló de la Plana</option>
+                        <option value="valdelinares">Aramón Valdelinares</option>
+                        <option value="xeraco">Xeraco</option>
+                        <option value="alto-de-aitana">Alto de Aitana</option>
+                        <option value="elche-de-la-sierra">Elche de la Sierra</option>
+                        <option value="lorca">Lorca</option>
+                        <option value="calar-alto">Observatorio de Calar Alto</option>
+                        <option value="loja">Loja</option>
+                        <option value="sierra-de-la-pandera">Sierra de la Pandera</option>
+                        <option value="cordoba">Córdoba</option>
+                        <option value="palos-de-la-frontera">La Rábida (Palos de la Frontera)</option>
+                        <option value="sevilla">Sevilla</option>
+                        <option value="jerez-de-la-frontera">Jerez de la Frontera</option>
+                        <option value="penas-blancas">Peñas Blancas (Estepona)</option>
+                        <option value="collado-del-alguacil">Collado del Alguacil</option>
+                        <option value="granada">Granada</option>
+                    </select>
+                </p>
 
-            <p>
-                <!-- <label for="pregunta6">6. ¿De qué tipo es la etapa?</label> -->
-                <fieldset id="pregunta6">
-                    <legend>6. ¿De qué tipo es la etapa?</legend>
+                <p>
+                    <!-- <label for="pregunta6">6. ¿De qué tipo es la etapa?</label> -->
+                    <fieldset id="pregunta6">
+                        <legend>6. ¿De qué tipo es la etapa?</legend>
 
-                    <input required type="radio" id="typeChoice1" name="type" value="llana" />
-                    <label for="typeChoice1">Llana</label>
+                        <input required type="radio" id="typeChoice1" name="type" value="llana" />
+                        <label for="typeChoice1">Llana</label>
 
-                    <input required type="radio" id="typeChoice2" name="type" value="media-montana" />
-                    <label for="typeChoice2">Media montaña</label>
+                        <input required type="radio" id="typeChoice2" name="type" value="media-montana" />
+                        <label for="typeChoice2">Media montaña</label>
 
-                    <input required type="radio" id="typeChoice3" name="type" value="montana" />
-                    <label for="typeChoice3">Montaña</label>
+                        <input required type="radio" id="typeChoice3" name="type" value="montana" />
+                        <label for="typeChoice3">Montaña</label>
 
-                    <input required type="radio" id="typeChoice4" name="type" value="contrarreloj-individual" />
-                    <label for="typeChoice4">Contrarreloj individual</label>
+                        <input required type="radio" id="typeChoice4" name="type" value="contrarreloj-individual" />
+                        <label for="typeChoice4">Contrarreloj individual</label>
 
-                    <input required type="radio" id="typeChoice5" name="type" value="contrarreloj-equipos" />
-                    <label for="typeChoice4">Contrarreloj por equipos</label>
-                </fieldset>
-            </p>
+                        <input required type="radio" id="typeChoice5" name="type" value="contrarreloj-equipos" />
+                        <label for="typeChoice4">Contrarreloj por equipos</label>
+                    </fieldset>
+                </p>
 
-            <p>
-                <!-- <label for="pregunta7">7. ¿Qué hitos están presentes?</label> -->
-                <fieldset id="pregunta7">
-                    <legend>7. ¿Qué hitos están presentes?</legend>
-                    <input type="checkbox" id="milestonesChoice1" name="milestones" value="puerto-montana" />
-                    <label for="milestonesChoice1">Puerto de montaña</label>
+                <p>
+                    <!-- <label for="pregunta7">7. ¿Qué hitos están presentes?</label> -->
+                    <fieldset id="pregunta7">
+                        <legend>7. ¿Qué hitos están presentes?</legend>
+                        <input type="checkbox" id="milestonesChoice1" name="milestones" value="puerto-montana" />
+                        <label for="milestonesChoice1">Puerto de montaña</label>
 
-                    <input type="checkbox" id="milestonesChoice2" name="milestones" value="puert-especial" />
-                    <label for="milestonesChoice2">Puerto categoría especial</label>
+                        <input type="checkbox" id="milestonesChoice2" name="milestones" value="puert-especial" />
+                        <label for="milestonesChoice2">Puerto categoría especial</label>
 
-                    <input type="checkbox" id="milestonesChoice3" name="milestones" value="sprint-intermedio" />
-                    <label for="milestonesChoice3">Sprint intermedio</label>
+                        <input type="checkbox" id="milestonesChoice3" name="milestones" value="sprint-intermedio" />
+                        <label for="milestonesChoice3">Sprint intermedio</label>
 
-                    <input type="checkbox" id="milestonesChoice4" name="milestones" value="sprint-bonificado" />
-                    <label for="milestonesChoice4">Sprint bonificado</label>
+                        <input type="checkbox" id="milestonesChoice4" name="milestones" value="sprint-bonificado" />
+                        <label for="milestonesChoice4">Sprint bonificado</label>
 
-                    <input type="checkbox" id="milestonesChoice5" name="milestones" value="sin-hitos" />
-                    <label for="milestonesChoice4">Sin hitos</label>
-                </fieldset>
-            </p>
+                        <input type="checkbox" id="milestonesChoice5" name="milestones" value="sin-hitos" />
+                        <label for="milestonesChoice4">Sin hitos</label>
+                    </fieldset>
+                </p>
 
-            <p>
-                <label for="difficultySlider">8. Valore la duerza de la etapa</label>
-                <input id="difficultySlider" name="difficulty" type="range" min="1" max="10" value="5" />
-            </p>
+                <p>
+                    <label for="difficultySlider">8. Valore la duerza de la etapa</label>
+                    <input id="difficultySlider" name="difficulty" type="range" min="1" max="10" value="5" />
+                </p>
 
-            <p>
-                <label for="descriptionText">9. Describa la etapa</label>
-                <textarea required name="description" id="descriptionText">
-                    
-                </textarea>
-            </p>
+                <p>
+                    <label for="descriptionText">9. Describa la etapa</label>
+                    <textarea required name="description" id="descriptionText">
+                        
+                    </textarea>
+                </p>
 
-            <p>
-                <label for="pregunta10">10. ¿Cuál es el desnivel acumulado de la etapa?</label>
-                <input type="number" name="uneveness" id="pregunta10" placeholder="Desnivel de la etapa" />
-            </p>
-            
-            <p>
-                <label for="pregunta11">11. Introduce su nombre</label>
-                <input type="text" name="name" id="pregunta11" placeholder="Nombre" />
-            </p>
+                <p>
+                    <label for="pregunta10">10. ¿Cuál es el desnivel acumulado de la etapa?</label>
+                    <input type="number" name="uneveness" id="pregunta10" placeholder="Desnivel de la etapa" />
+                </p>
+                
+                <p>
+                    <label for="pregunta11">11. Introduce su nombre</label>
+                    <input type="text" name="name" id="pregunta11" placeholder="Nombre" />
+                </p>
 
-            <button type="submit">Enviar respuestas</button>
-        </fieldset>
-    </form>
+                <button type="submit">Enviar respuestas</button>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p>Telmo Carlos Cerdeño Arévalo</p>
+        <a href="mailto:UO311091@uniovi.es">UO311091@uniovi.es</a>
+    </footer>
 </body>
 
 </html>

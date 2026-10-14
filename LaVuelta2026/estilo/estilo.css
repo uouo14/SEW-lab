@@ -9,5 +9,27 @@
 /*  Grupo de laboratorio:                */
 /* ***************************************/
 
+:root {
+    --color-primario: #FE6358; /*#fe2b1a*/
+    --color-secundario: #000000; /*#2596be*/
+    --color-negro: #000000;
+    --color-blanco: #ffffff;
+}
 
+/* Especifidad: 001 */
+body {
+    font-family: Consolas, "Courier New", monospace;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
 
+/* Especifidad: 001 */
+header, footer {
+    background-color: var(--color-primario);
+    color: var(--color-negro);
+}
+
+/* Especifidad: 002 */
+header a, footer a {
+    color: var(--color-negro);
+}
