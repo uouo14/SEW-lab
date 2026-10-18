@@ -1,23 +1,35 @@
 import xml.etree.ElementTree as ET
 from sys import argv
 
-NAMESPACE = "http://www.uniovi.es"
-
-def getNameSpaceName(name : str) -> str:
-    return "{" + NAMESPACE + "}" + name
-
 class Converter():
     def __init__(self, path : str):
         self.filePath = path
+        self.NAMESPACE = "http://www.uniovi.es"
+        self.COLORS = {
+            "red": "#FF0000FF",
+            "blue": "#FFFF0000",
+            "green": "#FF00FF00",
+            "yellow": "#FF00FFFF"
+        }
         self.root = ET.Element('kml', xmlns="http://www.opengis.net/kml/2.2")
         self.doc = ET.SubElement(self.root, 'Document')
+        self.addStyles()
+        
+    def addStyles(self):
+        for color in self.COLORS:
+            style = ET.SubElement(self.doc, "Style", {
+                "id": color
+            })
+            iconStyle = ET.SubElement(style, "IconStyle")
+            ET.SubElement(iconStyle, "color").text = self.COLORS[color]
+        
+    def getNameSpaceName(self, name : str) -> str:
+        return "{" + self.NAMESPACE + "}" + name
     
-    def pointToKML(self, point : ET.Element, color = "#ff9E8E00") -> ET.SubElement:
+    def pointToKML(self, point : ET.Element, color = "yellow") -> ET.SubElement:
         placeMark = ET.SubElement(self.doc, 'Placemark')
         ET.SubElement(placeMark, 'name').text = (point.text or "Unnamed")
-        style = ET.SubElement(placeMark, 'Style')
-        pointStyle = ET.SubElement(style, 'IconStyle')
-        ET.SubElement(pointStyle, 'color').text = color
+        ET.SubElement(placeMark, "styleUrl").text = "#" + color
         
         newPoint = ET.SubElement(placeMark, 'Point')
         ET.SubElement(newPoint, 'coordinates').text = '{},{},{}'.format(point.get("longitude"), point.get("latitude"), point.get("altitude"))
@@ -26,16 +38,16 @@ class Converter():
 
     def milestoneToKML(self, milestone : ET.Element):
         milestoneType = milestone.get("type")
-        color = "#ff0b8000"
+        color = "green"
         if milestoneType == "sprint":
-            color = "#ff0e008f"
-        placeMark = self.pointToKML(milestone.find(getNameSpaceName("point")), color)
+            color = "blue"
+        placeMark = self.pointToKML(milestone.find(self.getNameSpaceName("point")), color)
         ET.SubElement(placeMark, 'description').text = milestoneType
         
     def createPath(self):
         tree = ET.parse(self.filePath)
         
-        allPoints = tree.findall(f".//{getNameSpaceName('route')}//{getNameSpaceName('point')}")
+        allPoints = tree.findall(f".//{self.getNameSpaceName('route')}//{self.getNameSpaceName('point')}")
         
         coords = ""
         
@@ -61,10 +73,10 @@ class Converter():
     def createPoints(self):
         tree = ET.parse(self.filePath)
 
-        startPoint = tree.find(f".//{getNameSpaceName('start-point')}")
-        endPoint = tree.find(f".//{getNameSpaceName('end-point')}")
-        normalPoints = tree.findall(f".//{getNameSpaceName('route')}/{getNameSpaceName('point')}")
-        milestones = tree.findall(f".//{getNameSpaceName('route')}/{getNameSpaceName('milestone')}")
+        startPoint = tree.find(f".//{self.getNameSpaceName('start-point')}")
+        endPoint = tree.find(f".//{self.getNameSpaceName('end-point')}")
+        normalPoints = tree.findall(f".//{self.getNameSpaceName('route')}/{self.getNameSpaceName('point')}")
+        milestones = tree.findall(f".//{self.getNameSpaceName('route')}/{self.getNameSpaceName('milestone')}")
         
         for point in normalPoints:
             self.pointToKML(point)
@@ -72,29 +84,24 @@ class Converter():
         for milestone in milestones:
             self.milestoneToKML(milestone)
         
-        self.changeName(self.pointToKML(startPoint.find(getNameSpaceName('point')), "#ff0000ff"), startPoint.text)
-        self.changeName(self.pointToKML(endPoint.find(getNameSpaceName('point')), "#ff0000ff"), endPoint.text)
+        self.changeName(self.pointToKML(startPoint.find(self.getNameSpaceName('point')), "red"), startPoint.text)
+        self.changeName(self.pointToKML(endPoint.find(self.getNameSpaceName('point')), "red"), endPoint.text)
         
         
     def save(self, name : str):
         tree = ET.ElementTree(self.root)
         ET.indent(tree)
         tree.write(name, encoding='utf-8', xml_declaration=True)
-
-def convertFile(path : str):
-    converter = Converter(path)
     
-    converter.createPoints()
-    converter.createPath()
-    
-    converter.save("result.kml")
+    def convertFile(self):
+        self.createPoints()
+        self.createPath()
+        self.save("result.kml")
 
 if __name__ == "__main__":
     if len(argv) != 2:
         print("Wrong use!\nCorrect use is: py xml2kml.py [origin path]")
         exit()
     
-    convertFile(argv[1])
-
-    
-    
+    converter = Converter(argv[1])
+    converter.convertFile()

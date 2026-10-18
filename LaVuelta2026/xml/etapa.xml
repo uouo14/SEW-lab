@@ -3,22 +3,82 @@
 <etapa name="Vélez-Málaga a Peñas Blancas-Estepona" number="19">
     <track>
         <length units="km">210.8</length>
-        <height units="m">11</height>
+        <height units="m">4.052</height>
         <start-point>
             <city-name>VÉLEZ-MÁLAGA</city-name>
-            <point longitude="10" latitude="12" altitude="23" distance-to-start="NaN"></point>
+            <point latitude="36.78086413720931" longitude="-4.109559201854732" altitude="25.27162551180518"
+                distance-to-start="0.0"></point>
         </start-point>
         <end-point>
             <city-name>PEÑAS BLANCAS. ESTEPONA</city-name>
-            <point longitude="16" latitude="15" altitude="12" distance-to-start="NaN"></point>
+            <point latitude="36.48326274806593" longitude="-5.200185078126268" altitude="1.68"
+                distance-to-start="210800"></point>
         </end-point>
         <route>
-            <point longitude="12" latitude="13" altitude="20" distance-to-start="10">Punto con nombre</point>
-            <milestone type="sprint">
-                <point longitude="12.5" latitude="14" altitude="18" distance-to-start="20">Hito 1</point>
+            <point longitude="-4.109559201854732" latitude="36.78086413720931"
+                altitude="25.27162551180518" distance-to-start="0.00">Vélez-Málaga</point>
+            <point longitude="-4.196980174115943" latitude="36.71607625862944"
+                altitude="4.143051761341217" distance-to-start="6615.92">Benajarafe</point>
+            <point longitude="-4.279884983041145" latitude="36.71451367157648"
+                altitude="2.283841306014842" distance-to-start="14007.74">Rincón de la Victoria</point>
+            <point longitude="-4.302408321320841" latitude="36.71660615619535"
+                altitude="10.12902023317217" distance-to-start="16028.81">La Cala del Moral</point>
+            <point longitude="-4.365841887385963" latitude="36.72224530329355"
+                altitude="11.47529933372594" distance-to-start="21717.37" />
+            <point longitude="-4.3698284971001" latitude="36.72242060029967"
+                altitude="19.98588762342759" distance-to-start="22073.22" />
+            <point longitude="-4.389301276444528" latitude="36.72263799497296"
+                altitude="6.345053780268839" distance-to-start="23808.95" />
+            <point longitude="-4.398141003021914" latitude="36.72197710201801"
+                altitude="3.468090494759962" distance-to-start="24600.23" />
+            <point longitude="-4.415927947678234" latitude="36.719516626086"
+                altitude="4.929533217156226" distance-to-start="26209.01">Cártama</point>
+            <point longitude="-4.436908972958636" latitude="36.71707374668748"
+                altitude="9.01616659776076" distance-to-start="28098.72">El Rodeo</point>
+            <point longitude="-4.617392069214056" latitude="36.71827158721263"
+                altitude="50.24946183793463" distance-to-start="44186.27" />
+            <point longitude="-4.756945845733398" latitude="36.66242042534359"
+                altitude="190.0935207386046" distance-to-start="58093.23">Coín</point>
+            <point longitude="-4.864854801064922" latitude="36.72888134894805"
+                altitude="380.2030312636177" distance-to-start="70224.91">Alozaina</point>
+            <point longitude="-4.91577604882033" latitude="36.73368103721315"
+                altitude="696.5997507359572" distance-to-start="74794.15">Yunquera</point>
+            <milestone type="puerto de montaña">
+                <point longitude="-4.927896121846182" latitude="36.74594788912925"
+                    altitude="822.9023194814916" distance-to-start="76533.95">Puerto de las abejas</point>
             </milestone>
-            <point longitude="14" latitude="15" altitude="14" distance-to-start="150"></point>
-            <point longitude="16" latitude="15" altitude="13" distance-to-start="200"></point>
+            <point longitude="-4.94975475119497" latitude="36.78967305282414"
+                altitude="558.6420991479782" distance-to-start="81771.34">El Burgo</point>
+            <milestone type="puerto de montaña">
+                <point longitude="-5.048587064126658" latitude="36.78869210141781"
+                    altitude="1068.844813246149" distance-to-start="90573.03">Puerto del Viento</point>
+            </milestone>
+            <point longitude="-5.14796958204295" latitude="36.75365844039622"
+                altitude="721.4020687494116" distance-to-start="100244.38">Ronda</point>
+            <point longitude="-5.11715295640715" latitude="36.6996663792882"
+                altitude="960.3295250335121" distance-to-start="106846.41" />
+            <point longitude="-4.982341254969387" latitude="36.48792963275449"
+                altitude="19.36726360042413" distance-to-start="133288.37">San Pedro Alcántara</point>
+            <point longitude="-4.98571825546239" latitude="36.48428527149662"
+                altitude="27.95198822712069" distance-to-start="133793.71" />
+            <point longitude="-4.999950070598389" latitude="36.47542269408599"
+                altitude="19.55413611173269" distance-to-start="135403.14" />
+            <point longitude="-5.120873789338953" latitude="36.43276974124511"
+                altitude="15.12461508319304" distance-to-start="147212.53" />
+            <milestone type="sprint">
+                <point longitude="-5.1473884687799" latitude="36.42284289495984"
+                    altitude="4.461248478475164" distance-to-start="149828.99">Estepona</point>
+            </milestone>
+            <point longitude="-5.146503804619672" latitude="36.4314286854233"
+                altitude="29.03395618639424" distance-to-start="150786.96" />
+            <point longitude="-5.147799849254396" latitude="36.4362192229507"
+                altitude="62.02355039673432" distance-to-start="151332.12" />
+            <point longitude="-5.188950126618836" latitude="36.50453340991211"
+                altitude="975.6803461543338" distance-to-start="159772.61" />
+            <milestone type="puerto de montaña">
+                <point longitude="-5.200185078126268" latitude="36.48326274806593"
+                    altitude="1278.601602521908" distance-to-start="162342.20">Peñas Blancas</point>
+            </milestone>
         </route>
     </track>
     <date format="DD/MM/YYYY">11/09/2026</date>
@@ -42,8 +102,8 @@
     </podcast-galery>
     <podium>
         <podium-winner>Edward Dunbar</podium-winner>
-        <podium-finisher difference="14">Santiago Buitrago</podium-finisher>
-        <podium-finisher difference="23">Thomas Gloag</podium-finisher>
+        <podium-finisher difference="00:00:14">Santiago Buitrago</podium-finisher>
+        <podium-finisher difference="00:00:23">Thomas Gloag</podium-finisher>
     </podium>
     <global-podium>
         <podium-winner>Enric Mas</podium-winner>
