@@ -9,5 +9,14 @@
 /*  Grupo de laboratorio:                */
 /* ***************************************/
 
+section:has(h3 + ul + picture) {
+    display: flex;
+}
 
+section:has(h3 + ul + picture) ul {
+    flex: 2;
+}
 
+section img {
+    flex: 3;
+}

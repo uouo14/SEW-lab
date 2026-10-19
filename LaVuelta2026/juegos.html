@@ -5,7 +5,7 @@
 <head>
     <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
-    <title>LaVuelta2026: Juegos</title>
+    <title>LaVuelta2026:  Juegos</title>
     <link rel="icon" href="mutimedia/favicon.png" type="image/x-icon">
 
     <meta name="author" content="Telmo Carlos Cerdeño Arévalo" />
@@ -20,7 +20,7 @@
 
 <body>
     <header>
-        <h1>La Vuelta 2026</h1>
+        <h1><a href="./index.html">La Vuelta 2026</a></h1>
 
         <nav>
             <a href="index.html">Inicio</a>
@@ -29,10 +29,18 @@
             <a href="etapa.html">Etapa</a>
             <a href="meteorologia.html">Meteorología</a>
             <a href="clasificaciones.html">Clasificaciones</a>
-            <a href="juegos.html">Juegos</a>
+            <a href="juegos.html" aria-current="page">Juegos</a>
             <a href="ayuda.html">Ayuda</a>
         </nav>
     </header>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Juegos</li>
+        </ol>
+   </nav>
 
     <main>
         <h2>Juegos</h2>
@@ -119,7 +127,7 @@
                     </select>
                 </p>
 
-                <p>
+  
                     <!-- <label for="pregunta6">6. ¿De qué tipo es la etapa?</label> -->
                     <fieldset id="pregunta6">
                         <legend>6. ¿De qué tipo es la etapa?</legend>
@@ -137,11 +145,9 @@
                         <label for="typeChoice4">Contrarreloj individual</label>
 
                         <input required type="radio" id="typeChoice5" name="type" value="contrarreloj-equipos" />
-                        <label for="typeChoice4">Contrarreloj por equipos</label>
+                        <label for="typeChoice5">Contrarreloj por equipos</label>
                     </fieldset>
-                </p>
-
-                <p>
+  
                     <!-- <label for="pregunta7">7. ¿Qué hitos están presentes?</label> -->
                     <fieldset id="pregunta7">
                         <legend>7. ¿Qué hitos están presentes?</legend>
@@ -158,9 +164,8 @@
                         <label for="milestonesChoice4">Sprint bonificado</label>
 
                         <input type="checkbox" id="milestonesChoice5" name="milestones" value="sin-hitos" />
-                        <label for="milestonesChoice4">Sin hitos</label>
+                        <label for="milestonesChoice5">Sin hitos</label>
                     </fieldset>
-                </p>
 
                 <p>
                     <label for="difficultySlider">8. Valore la duerza de la etapa</label>

@@ -9,9 +9,20 @@
 /*  Grupo de laboratorio:                */
 /* ***************************************/
 
+/*
+Gama cromática
+Color principal (código hexadecimal): #B01717
+    Contraste de 1.13:1 con el color secundario (no usable)
+    Contraste de 2.98:1 con el color negro      (no usable)
+    Contraste de 7.04:1 con el color blanco     (usable)
+Color secundario (código hexadecimal): #17576E
+    Contraste de 1.13:1 con el color principal  (no usable)
+    Contraste de 2.62:1 con el color negro      (no usable)
+    Contraste de 8:1 con el color blanco        (usable)
+*/
 :root {
-    --color-primario: #FE6358; /*#fe2b1a*/
-    --color-secundario: #000000; /*#2596be*/
+    --color-primario: #B01717;
+    --color-secundario: #17576E;
     --color-negro: #000000;
     --color-blanco: #ffffff;
 }
@@ -23,13 +34,55 @@ body {
     color: var(--color-negro);
 }
 
-/* Especifidad: 001 */
+/* Especifidad: 001, 001 */
 header, footer {
+    padding: 1vw;
     background-color: var(--color-primario);
-    color: var(--color-negro);
+    color: var(--color-blanco);
 }
 
-/* Especifidad: 002 */
+/* Especifidad: 001 */
+h2 {
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+}
+
+/* Especifidad: 002, 002 */
 header a, footer a {
-    color: var(--color-negro);
+    color: var(--color-blanco); /*color de fondo heredado de header y footer*/
+    text-decoration: none;
+}
+
+/* Especifidad: 001 */
+main {
+    padding-left: 1vw;
+}
+
+/* Especifidad: 011 */
+a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Especifidad: 013 */
+nav[aria-label="migas"] ol {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: flex-end;
+}
+
+/* Especifidad: 014 */
+nav[aria-label="migas"] ol li a {
+    text-decoration: none;
+    color: var(--color-negro); /*color de fondo heredado de body*/
+}
+
+/* Especifidad: 013 */
+nav[aria-label="migas"] ol li {
+    padding-left: 1vw;
+}
+
+/* Especifidad: 023 */
+nav[aria-label="migas"] ol li:last-child {
+    font-size: 1.3em;
 }
