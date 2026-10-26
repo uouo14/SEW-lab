@@ -9,31 +9,37 @@
 /*  Grupo de laboratorio:                */
 /* ***************************************/
 
+/* Especifidad: 004 */
 section:has(h3 + ul + picture) {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
 }
 
+/* Especifidad: 005 */
 section:has(h3 + ul + picture) h3 {
     flex-basis: 100%;
 }
 
+/* Especifidad: 005 */
 section:has(h3 + ul + picture) picture {
     order: 1;
 }
 
+/* Especifidad: 005 */
 section:has(h3 + ul + picture) ul {
     order: 2;
     list-style: none;
 }
 
+/* Especifidad: 003 */
 section:has(video + audio) {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 }
 
+/* Especifidad: 003 */
 section:has(article + article) {
     display: grid;
     grid-template-columns: repeat(4, 25fr);
@@ -42,11 +48,13 @@ section:has(article + article) {
     align-items: center;
 }
 
+/* Especifidad: 003 */
 section:has(article + article) h3 {
     grid-column-start: 1;
     grid-column-end: -1;
 }
 
+/* Especifidad: 001 */
 body {
     display: grid;
     grid-template-areas:
@@ -60,6 +68,7 @@ body {
     margin: 0;
 }
 
+/* Especifidad: 001 */
 header {
     grid-area: cabecera;
     display: flex;
@@ -67,14 +76,17 @@ header {
     justify-content: space-between;
 }
 
+/* Especifidad: 012 */
 header + nav[aria-label="migas"] {
     grid-area: migas;
 }
 
+/* Especifidad: 001 */
 main {
     grid-area: contenido;
 }
 
+/* Especifidad: 001 */
 footer {
     grid-area: pie;
     display: flex;
@@ -82,6 +94,7 @@ footer {
     align-items: center;
 }
 
+/* Especifidad: 002 */
 section img {
     flex: 3;
 }

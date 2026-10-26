@@ -87,15 +87,18 @@ nav[aria-label="migas"] ol li:last-child {
     font-size: 1.3em;
 }
 
+/* Especifidad: 016 */
 section:has(h3 + ul + picture) ul li:first-child {
     font-weight: bold;
     font-size: 1.3em;
 }
 
+/* Especifidad: 016 */
 section:has(h3 + ul + picture) ul li:nth-child(3) {
     font-size: 1.3em;
 }
 
+/* Especifidad: 016 */
 section:has(h3 + ul + picture) ul li:nth-child(4) {
     font-weight: bold;
 }
