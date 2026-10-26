@@ -11,10 +11,75 @@
 
 section:has(h3 + ul + picture) {
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+section:has(h3 + ul + picture) h3 {
+    flex-basis: 100%;
+}
+
+section:has(h3 + ul + picture) picture {
+    order: 1;
 }
 
 section:has(h3 + ul + picture) ul {
-    flex: 2;
+    order: 2;
+    list-style: none;
+}
+
+section:has(video + audio) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 25fr);
+    gap: 1em;
+    justify-items: center;
+    align-items: center;
+}
+
+section:has(article + article) h3 {
+    grid-column-start: 1;
+    grid-column-end: -1;
+}
+
+body {
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "migas"
+        "contenido"
+        "pie"
+    ;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    grid-area: cabecera;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header + nav[aria-label="migas"] {
+    grid-area: migas;
+}
+
+main {
+    grid-area: contenido;
+}
+
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 section img {
