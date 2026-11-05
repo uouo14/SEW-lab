@@ -52,11 +52,6 @@ header a, footer a {
     text-decoration: none;
 }
 
-/* Especifidad: 001 */
-main {
-    padding-left: 1vw;
-}
-
 /* Especifidad: 011 */
 a[aria-current="page"] {
     text-decoration: underline;
@@ -98,4 +93,226 @@ section:has(h3 + ul + picture) ul li:nth-child(3) {
 
 section:has(h3 + ul + picture) ul li:nth-child(4) {
     font-weight: bold;
+}
+
+/* ***************************************/
+/*           Index page sections         */
+/* ***************************************/
+
+/* Especifidad: 002 */
+section h3 {
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+/* Especifidad: 002 */
+section p {
+    line-height: 1.6;
+    margin-bottom: 1em;
+}
+
+/* Especifidad: 002 */
+section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Especifidad: 002 */
+section ul li {
+    margin-bottom: 0.8em;
+    padding-left: 1em;
+}
+
+/* Especifidad: 003 */
+section ul li a {
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Especifidad: 004 */
+section ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ***************************************/
+/*           Table styling               */
+/* ***************************************/
+
+/* Especifidad: 001 */
+table {
+    border-collapse: collapse;
+    margin: 1em 0;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especifidad: 001 */
+caption {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+    padding-bottom: 0.5em;
+    caption-side: top;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Especifidad: 001 */
+thead {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+/* Especifidad: 002 */
+th, td {
+    padding: 0.6em 0.8em;
+    text-align: left;
+    border: 0.2em solid var(--color-negro);
+}
+
+
+/* ***************************************/
+/*           Form styling                */
+/* ***************************************/
+
+/* Especifidad: 001 */
+fieldset {
+    border: 0.2em solid var(--color-secundario);
+    padding: 1.5em;
+    margin: 1em 0;
+}
+
+/* Especifidad: 001 */
+legend {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+    padding: 0 0.5em;
+}
+
+/* Especifidad: 002 */
+form p {
+    margin-bottom: 1.2em;
+}
+
+/* Especifidad: 001 */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.4em;
+    color: var(--color-negro);
+}
+
+/* Especifidad: 001 */
+input[type="number"],
+input[type="date"],
+input[type="text"],
+select {
+    max-width: 100%;
+    padding: 0.5em;
+    border: 0.2em solid var(--color-secundario);
+    font-family: inherit;
+    font-size: 1em;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especifidad: 001 */
+input:focus,
+select:focus {
+    outline: 0.1em solid var(--color-primario);
+    outline-offset: 0.1em;
+}
+
+/* Especifidad: 001 */
+input:required:invalid {
+    border-color: var(--color-primario);
+}
+
+/* Especifidad: 001 */
+input:required:valid {
+    border-color: var(--color-secundario);
+}
+
+/* Especifidad: 001 */
+button[type="submit"] {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    border: none;
+    padding: 0.8em 2em;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1em;
+}
+
+/* Especifidad: 002 */
+button[type="submit"]:hover {
+    background-color: var(--color-secundario);
+}
+
+/* ***************************************/
+/*           Article cards               */
+/* ***************************************/
+
+/* Especifidad: 001 */
+article {
+    border: 0.2em solid var(--color-secundario);
+    padding: 1em;
+    text-align: center;
+    background-color: var(--color-blanco);
+}
+
+/* Especifidad: 002 */
+article h4 {
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+}
+
+/* Especifidad: 003 */
+article h4 a {
+    color: var(--color-secundario); /*color de fondo heredado de body*/
+    text-decoration: none;
+}
+
+/* Especifidad: 004 */
+article h4 a:hover {
+    text-decoration: underline;
+}
+
+/* Especifidad: 002 */
+article img {
+    margin-bottom: 0.5em;
+}
+
+/* Especifidad: 002 */
+article p {
+    margin: 0.3em;
+    font-size: 0.9em;
+}
+
+/* ***************************************/
+/*           Figure styling              */
+/* ***************************************/
+
+/* Especifidad: 001 */
+figure {
+    margin: 1em;
+    text-align: center;
+}
+
+/* Especifidad: 002 */
+figure img {
+    border: 0.2em solid var(--color-secundario);
+}
+
+/* Especifidad: 001 */
+figcaption {
+    font-style: italic;
+    color: var(--color-negro);
+    margin-top: 0.5em;
+    font-size: 0.9em;
 }
