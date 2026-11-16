@@ -129,3 +129,5 @@ function mostrarInformacion() {
     team.getPaginaWeb();
     team.leerEquipo();
 }
+
+mostrarInformacion();

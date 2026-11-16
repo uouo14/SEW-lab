@@ -234,6 +234,12 @@ header > button {
         padding-left: 0.5em;
         padding-right: 0.5em;
     }
+
+    /* Especifidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
 }
 
 /* Especifidad: 002 */
