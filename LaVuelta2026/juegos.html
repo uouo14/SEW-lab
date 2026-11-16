@@ -16,11 +16,17 @@
     <!--Enlace a las hojas de estilo-->
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/formulario.js" defer></script>
 </head>
 
 <body>
-    <header >
+    <header>
         <h1><a href="./index.html">La Vuelta 2026</a></h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
 
         <nav>
             <a href="index.html">Inicio</a>
@@ -33,6 +39,13 @@
             <a href="ayuda.html">Ayuda</a>
         </nav>
     </header>
+
+    <search aria-label="Buscador">
+        <label for="busqueda">
+            <img src="mutimedia/buscador.png" alt="icono lupa" />
+        </label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
 
     <nav aria-label="migas">
         <ol>
@@ -128,7 +141,7 @@
                 </p>
 
   
-                    <!-- <label for="pregunta6">6. ¿De qué tipo es la etapa?</label> -->
+                <p>
                     <fieldset id="pregunta6">
                         <legend>6. ¿De qué tipo es la etapa?</legend>
 
@@ -147,28 +160,30 @@
                         <input required type="radio" id="typeChoice5" name="type" value="contrarreloj-equipos" />
                         <label for="typeChoice5">Contrarreloj por equipos</label>
                     </fieldset>
+                </p>
   
-                    <!-- <label for="pregunta7">7. ¿Qué hitos están presentes?</label> -->
-                    <fieldset id="pregunta7" >
+                <p>
+                    <fieldset id="pregunta7">
                         <legend>7. ¿Qué hitos están presentes?</legend>
-                        <input type="checkbox" id="milestonesChoice1" name="milestones" value="puerto-montana" />
+                        <input type="radio" id="milestonesChoice1" name="milestones" value="puerto-montana" />
                         <label for="milestonesChoice1">Puerto de montaña</label>
 
-                        <input type="checkbox" id="milestonesChoice2" name="milestones" value="puert-especial" />
+                        <input type="radio" id="milestonesChoice2" name="milestones" value="puert-especial" />
                         <label for="milestonesChoice2">Puerto categoría especial</label>
 
-                        <input type="checkbox" id="milestonesChoice3" name="milestones" value="sprint-intermedio" />
+                        <input type="radio" id="milestonesChoice3" name="milestones" value="sprint-intermedio" />
                         <label for="milestonesChoice3">Sprint intermedio</label>
 
-                        <input type="checkbox" id="milestonesChoice4" name="milestones" value="sprint-bonificado" />
+                        <input type="radio" id="milestonesChoice4" name="milestones" value="sprint-bonificado" />
                         <label for="milestonesChoice4">Sprint bonificado</label>
 
-                        <input type="checkbox" id="milestonesChoice5" name="milestones" value="sin-hitos" />
+                        <input type="radio" id="milestonesChoice5" name="milestones" value="sin-hitos" />
                         <label for="milestonesChoice5">Sin hitos</label>
                     </fieldset>
+                </p>
 
                 <p>
-                    <label for="difficultySlider">8. Valore la duerza de la etapa</label>
+                    <label for="difficultySlider">8. Valore la dureza de la etapa</label>
                     <input id="difficultySlider" name="difficulty" type="range" min="1" max="10" value="5" />
                 </p>
 

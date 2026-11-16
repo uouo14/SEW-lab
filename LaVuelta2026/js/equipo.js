@@ -54,13 +54,35 @@ class Team {
     }
 
     mostrarAlineacion() {
+        this.alineation.sort((a, b) => a.dorsal - b.dorsal);
+
+        var section = document.querySelector("main > section:last-of-type");
         for (var i = 0; i < this.alineation.length; i++) {
-            let element = document.querySelector("section > article:nth-of-type(" + (i + 1) + ")");
-            let name = this.alineation[i].name + " " + this.alineation[i].surname;
-            element.querySelector("h4").textContent = name;
-            // element.querySelector("img").setAttribute("src", "./mutimedia/" + name.toLowerCase().replace(/\s+/g, "_") + ".png");
-            element.querySelector("p:first-of-type").textContent = this.alineation[i].dorsal;
-            element.querySelector("p:last-of-type").textContent = this.alineation[i].birthdate + " - " + this.alineation[i].nationality;
+            let ciclista = this.alineation[i];
+            let name = ciclista.name + " " + ciclista.surname;
+
+            let article = document.createElement("article");
+
+            let h4 = document.createElement("h4");
+            h4.textContent = name;
+            article.appendChild(h4);
+
+            let img = document.createElement("img");
+            img.src = "mutimedia/ciclista.png";
+            img.alt = "Imagen del ciclista";
+            img.width = 128;
+            img.height = 128;
+            article.appendChild(img);
+
+            let pDorsal = document.createElement("p");
+            pDorsal.textContent = ciclista.dorsal;
+            article.appendChild(pDorsal);
+
+            let pInfo = document.createElement("p");
+            pInfo.textContent = ciclista.birthdate + " - " + ciclista.nationality;
+            article.appendChild(pInfo);
+
+            section.appendChild(article);
         }
     }
 

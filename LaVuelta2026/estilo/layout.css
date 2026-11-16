@@ -59,11 +59,12 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
+        "buscador"
         "migas"
         "contenido"
         "pie"
     ;
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto auto 1fr auto;
     min-height: 100vh;
     margin: 0;
 }
@@ -74,6 +75,15 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+/* Especifidad: 001 */
+search {
+    grid-area: buscador;
+    justify-self: end;
+    padding: 0.5em;
+    margin: 0.5em;
+    border: 1px solid #17576E;
 }
 
 /* Especifidad: 012 */
@@ -112,12 +122,35 @@ header nav a {
     padding: 0.3em 0.6em;
 }
 
+/* Especifidad: 002 */
+header > button {
+    display: none;
+}
+
 /* ***************************************/
 /*           Responsive design           */
 /* ***************************************/
 
 /* Tablet: 768px - 1024px */
 @media (max-width: 1024px) {
+    /* Especifidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 0.5em;
+    }
+
+    /* Especifidad: 002 */
+    header > nav {
+        display: none;
+    }
+
+    /* Especifidad: 002 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
     /* Especifidad: 001 */
     section:has(article + article) {
         grid-template-columns: repeat(2, 50fr);
@@ -132,6 +165,24 @@ header nav a {
 
 /* Mobile: < 768px */
 @media (max-width: 768px) {
+    /* Especifidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 0.5em;
+    }
+
+    /* Especifidad: 002 */
+    header > nav {
+        display: none;
+    }
+
+    /* Especifidad: 002 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
     /* Especifidad: 001 */
     header {
         flex-direction: column;

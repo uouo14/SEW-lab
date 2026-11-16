@@ -98,6 +98,11 @@ section:has(h3 + ul + picture) ul li:nth-child(4) {
     font-weight: bold;
 }
 
+/* Especifidad: 011 */
+input[type="search"] {
+    border: none;
+}
+
 /* ***************************************/
 /*           Index page sections         */
 /* ***************************************/
