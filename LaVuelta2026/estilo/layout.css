@@ -246,3 +246,31 @@ header > button {
 section img {
     flex: 3;
 }
+
+/* ***************************************/
+/*        Mapa dinámico (Leaflet)        */
+/* ***************************************/
+
+/* Especifidad: 002 */
+main > div {
+    height: 500px;
+    width: 100%;
+    margin: 1em 0;
+}
+
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+    /* Especifidad: 002 */
+    main > div {
+        height: 400px;
+    }
+}
+
+/* Mobile: < 768px */
+@media (max-width: 768px) {
+    /* Especifidad: 002 */
+    main > div {
+        height: 300px;
+        width: 100%;
+    }
+}
