@@ -269,6 +269,7 @@ button[type="submit"]:hover {
 article {
     border: 0.2em solid var(--color-secundario);
     padding: 1em;
+    margin: 1em;
     text-align: center;
     background-color: var(--color-blanco);
 }
@@ -323,4 +324,9 @@ figcaption {
     color: var(--color-negro);
     margin-top: 0.5em;
     font-size: 0.9em;
+}
+
+main > section > div {
+    height: 50vh;
+    width: 50vw;
 }

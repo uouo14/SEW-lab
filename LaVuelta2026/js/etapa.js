@@ -1,5 +1,3 @@
-// etapa.js - Lectura de archivos XML locales con File API
-
 class Etapa {
     constructor() {
         this.xml = "";
@@ -80,8 +78,7 @@ class Etapa {
             this.generarClasificaciones();
             this.generarMultimedia();
             this.generarAltimetria();
-            const cargador = new CargadorKML("xml/etapa.kml");
-            cargador.leerArchivoKML();
+            this.crearMapa();
             this.limpiarSelector();
         } catch (error) {
             console.error("Error: " + error.message);
@@ -488,6 +485,13 @@ class Etapa {
         if (fileInput) {
             fileInput.remove();
         }
+
+    }
+
+    crearMapa() {
+        document.querySelector("main").appendChild(document.createElement("section"));
+        const cargador = new CargadorKML("xml/etapa.kml");
+        cargador.leerArchivoKML();
     }
 
 }
@@ -572,7 +576,7 @@ class CargadorKML {
     }
 
     insertarCapaKML() {
-        const main = document.querySelector("main");
+        const main = document.querySelector("main section:last-child");
         if (!main) return;
 
         // Crear el encabezado h3 "Mapa dinámico"
@@ -586,7 +590,7 @@ class CargadorKML {
         main.appendChild(mapaDiv);
 
         // Inicializar el mapa centrado en el punto de salida
-        const centro = this.salida ? [this.salida.lat, this.salida.lon] : [36.6, -4.8];
+        const centro = [36.65, -4.65];
         const mapa = L.map(mapaDiv).setView(centro, 10);
 
         // Añadir capa base de OpenStreetMap
@@ -611,10 +615,10 @@ class CargadorKML {
         for (let j = 0; j < lineStrings.length; j++) {
             const lineString = lineStrings[j];
             const coordsElem = lineString.getElementsByTagName("coordinates")[0];
-            if (!coordsElem) continue;
+            if (!coordsElem) continue;    
 
             const coordsText = coordsElem.textContent.trim();
-            const coordPairs = coordsText.split(" ");
+            const coordPairs = coordsText.split("\n");
             const latLngs = [];
 
             for (let k = 0; k < coordPairs.length; k++) {
@@ -640,6 +644,4 @@ class CargadorKML {
     }
 }
 
-document.addEventListener("DOMContentLoaded", function () {
-    new Etapa();
-});
+new Etapa();
