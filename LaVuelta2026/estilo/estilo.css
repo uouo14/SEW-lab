@@ -35,7 +35,8 @@ body {
 }
 
 /* Especifidad: 001, 001 */
-header, footer {
+header,
+footer {
     padding: 1vw;
     background-color: var(--color-primario);
     color: var(--color-blanco);
@@ -43,12 +44,15 @@ header, footer {
 
 /* Especifidad: 001 */
 h2 {
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
 }
 
 /* Especifidad: 002, 002 */
-header a, footer a {
-    color: var(--color-blanco); /*color de fondo heredado de header y footer*/
+header a,
+footer a {
+    color: var(--color-blanco);
+    /*color de fondo heredado de header y footer*/
     text-decoration: none;
 }
 
@@ -69,7 +73,8 @@ nav[aria-label="migas"] ol {
 /* Especifidad: 014 */
 nav[aria-label="migas"] ol li a {
     text-decoration: none;
-    color: var(--color-negro); /*color de fondo heredado de body*/
+    color: var(--color-negro);
+    /*color de fondo heredado de body*/
 }
 
 /* Especifidad: 013 */
@@ -103,13 +108,20 @@ input[type="search"] {
     border: none;
 }
 
+search {
+    border: 1px solid var(--color-secundario);
+    padding: 0.5em;
+    margin: 0.5em;
+}
+
 /* ***************************************/
 /*           Index page sections         */
 /* ***************************************/
 
 /* Especifidad: 002 */
 section h3 {
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
     margin-top: 1.5em;
     margin-bottom: 0.5em;
 }
@@ -134,7 +146,8 @@ section ul li {
 
 /* Especifidad: 003 */
 section ul li a {
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
     text-decoration: none;
     font-weight: bold;
 }
@@ -160,7 +173,8 @@ table {
 caption {
     font-weight: bold;
     font-size: 1.1em;
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
     padding-bottom: 0.5em;
     caption-side: top;
     text-align: left;
@@ -174,7 +188,8 @@ thead {
 }
 
 /* Especifidad: 002 */
-th, td {
+th,
+td {
     padding: 0.6em 0.8em;
     text-align: left;
     border: 0.2em solid var(--color-negro);
@@ -196,7 +211,8 @@ fieldset {
 legend {
     font-weight: bold;
     font-size: 1.2em;
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
     padding: 0 0.5em;
 }
 
@@ -207,7 +223,7 @@ form p {
 
 /* Especifidad: 001 */
 label {
-    display: block;
+    /* display: block; */
     font-weight: bold;
     margin-bottom: 0.4em;
     color: var(--color-negro);
@@ -278,12 +294,14 @@ article {
 article h4 {
     margin-top: 0;
     margin-bottom: 0.5em;
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
 }
 
 /* Especifidad: 003 */
 article h4 a {
-    color: var(--color-secundario); /*color de fondo heredado de body*/
+    color: var(--color-secundario);
+    /*color de fondo heredado de body*/
     text-decoration: none;
 }
 
@@ -326,7 +344,7 @@ figcaption {
     font-size: 0.9em;
 }
 
-main > section > div {
+main>section>div {
     height: 50vh;
     width: 50vw;
 }

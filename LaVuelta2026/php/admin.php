@@ -1,74 +1,84 @@
-<abandonos>
-    <etapa numero="2">
-        <abandono dorsal="194">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="3">
-        <abandono dorsal="143">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="5">
-        <abandono dorsal="28">No toma la salida</abandono>
-        <abandono dorsal="208">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="6">
-        <abandono dorsal="67">Durante la etapa</abandono>
-        <abandono dorsal="163">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="8">
-        <abandono dorsal="11">Durante la etapa</abandono>
-        <abandono dorsal="118">Durante la etapa</abandono>
-        <abandono dorsal="207">No toma la salida</abandono>
-        <abandono dorsal="213">Durante la etapa</abandono>
-        <abandono dorsal="227">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="9">
-        <abandono dorsal="16">Durante la etapa</abandono>
-        <abandono dorsal="101">Durante la etapa</abandono>
-        <abandono dorsal="184">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="10">
-        <abandono dorsal="68">Durante la etapa</abandono>
-        <abandono dorsal="112">No toma la salida</abandono>
-        <abandono dorsal="217">No toma la salida</abandono>
-    </etapa>
-    <etapa numero="11">
-        <abandono dorsal="88">No toma la salida</abandono>
-    </etapa>
-    <etapa numero="12">
-        <abandono dorsal="18">Durante la etapa</abandono>
-        <abandono dorsal="38">No toma la salida</abandono>
-        <abandono dorsal="57">No toma la salida</abandono>
-        <abandono dorsal="104">No toma la salida</abandono>
-        <abandono dorsal="155">Durante la etapa</abandono>
-        <abandono dorsal="173">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="13">
-        <abandono dorsal="15">Durante la etapa</abandono>
-        <abandono dorsal="46">Durante la etapa</abandono>
-        <abandono dorsal="102">Durante la etapa</abandono>
-        <abandono dorsal="108">Durante la etapa</abandono>
-        <abandono dorsal="111">No toma la salida</abandono>
-    </etapa>
-    <etapa numero="14">
-        <abandono dorsal="36">Durante la etapa</abandono>
-        <abandono dorsal="45">Durante la etapa</abandono>
-        <abandono dorsal="107">Durante la etapa</abandono>
-        <abandono dorsal="115">No toma la salida</abandono>
-        <abandono dorsal="216">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="16">
-        <abandono dorsal="218">Durante la etapa</abandono>
-    </etapa>
-    <etapa numero="18">
-        <abandono dorsal="146">No toma la salida</abandono>
-    </etapa>
-    <etapa numero="19">
-        <abandono dorsal="153">Durante la etapa</abandono>
-        <abandono dorsal="174">No toma la salida</abandono>
-        <abandono dorsal="182">No toma la salida</abandono>
-    </etapa>
-    <etapa numero="20">
-        <abandono dorsal="47">Durante la etapa</abandono>
-        <abandono dorsal="55">Durante la etapa</abandono>
-        <abandono dorsal="211">Durante la etapa</abandono>
-    </etapa>
-</abandonos>
+<?php
+declare(strict_types=1);
+
+require_once 'controladorAdmin.php';
+
+$controlador = new ControladorAdmin();
+$contenidoMain = $controlador->obtenerContenidoMain();
+?>
+
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LaVuelta2026: Administración</title>
+    <meta name="author" content="profes de sew">
+    <meta name="description" content="Administración de la base de datos">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="../multimedia/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css">
+    <link rel="stylesheet" type="text/css" href="../estilo/layout.css">
+
+    <script src="../js/buscador.js" defer></script>
+    <script src="../js/menu.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>
+        <a href="../index.html" title="Página principal del proyecto">LaVuelta2026</a>
+    </h1>
+
+    <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../ciclista.html">Ciclista</a>
+        <a href="../equipo.html">Equipo</a>
+        <a href="../etapa.html">Etapa</a>
+        <a href="../meteorologia.html">Meteorología</a>
+        <a href="clasificaciones.php">Clasificaciones</a>
+        <a href="../juegos.html">Juegos</a>
+        <a href="../ayuda.html">Ayuda</a>
+    </nav>
+</header>
+
+<nav aria-label="migas">
+    <ol>
+        <li><a href="../index.html">Inicio</a></li>
+        <li>&gt;&gt;</li>
+        <li>Admin</li>
+    </ol>
+</nav>
+
+<div>
+    <search aria-label="Buscador">
+        <label for="busqueda">
+            <img src="../multimedia/buscador.png" alt="icono lupa" width="16" height="16">
+        </label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar...">
+    </search>
+
+    <a href="admin.php" aria-current="page">
+        <img src="../multimedia/admin.png" alt="" width="16" height="16">
+        Admin
+    </a>
+</div>
+
+<main>
+
+    <?= $contenidoMain ?>
+
+</main>
+
+<footer>
+    <p>Profesores de SEW</p>
+    <address>
+        <a href="mailto:UOXXXXX@uniovi.es">UOXXXXX@uniovi.es</a>
+    </address>
+</footer>
+
+</body>
+</html>

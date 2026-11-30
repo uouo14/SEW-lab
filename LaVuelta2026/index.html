@@ -17,7 +17,8 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
     <script src="js/menu.js" defer></script>
     <script src="js/buscador.js" defer></script>
@@ -37,18 +38,23 @@
             <a href="equipo.html">Equipo</a>
             <a href="etapa.html">Etapa</a>
             <a href="meteorologia.html">Meteorología</a>
-            <a href="clasificaciones.html">Clasificaciones</a>
+            <a href="clasificaciones.php">Clasificaciones</a>
             <a href="juegos.html">Juegos</a>
             <a href="ayuda.html">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda">
-            <img src="mutimedia/buscador.png" alt="icono lupa" />
-        </label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="mutimedia/buscador.png" height="16" width="16" alt="icono lupa" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <img src="mutimedia/admin.png" height="16" width="16" alt="icono administrador" />
+        <a href="php/admin.php">Admin</a>
+    </div>
 
     <main>
         <h2>Inicio</h2>

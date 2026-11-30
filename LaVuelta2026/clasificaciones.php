@@ -8,7 +8,7 @@
     <link rel="icon" href="mutimedia/favicon.png" type="image/x-icon" />
 
     <meta name="author" content="Telmo Carlos Cerdeño Arévalo" />
-    <meta name="description" content="clasificaciones.html" />
+    <meta name="description" content="clasificaciones.php" />
 
     <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
 
@@ -32,19 +32,24 @@
             <a href="equipo.html">Equipo</a>
             <a href="etapa.html">Etapa</a>
             <a href="meteorologia.html">Meteorología</a>
-            <a href="clasificaciones.html" aria-current="page">Clasificaciones</a>
+            <a href="clasificaciones.php" aria-current="page">Clasificaciones</a>
             <a href="juegos.html">Juegos</a>
             <a href="ayuda.html">Ayuda</a>
         </nav>
    </header>
  
-   <search aria-label="Buscador">
-       <label for="busqueda">
-           <img src="mutimedia/buscador.png" alt="icono lupa" />
-       </label>
-       <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-   </search>
-
+   <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="mutimedia/buscador.png" height="16" width="16" alt="icono lupa" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <img src="mutimedia/admin.png" height="16" width="16" alt="icono administrador" />
+        <a href="php/admin.php">Admin</a>
+    </div>
+    
    <nav aria-label="migas">
         <ol>
             <li><a href="index.html">Inicio</a></li>
