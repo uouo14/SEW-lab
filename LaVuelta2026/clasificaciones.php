@@ -1,3 +1,10 @@
+<?php
+    declare(strict_types=1);
+    require_once "php/ControladorClasificaciones.php";
+    $controlador = new ControladorClasificaciones();
+    $contenidoMain = $controlador->getContenidoMain();
+?>
+
 <!DOCTYPE HTML>
 
 <html lang="es">
@@ -5,10 +12,10 @@
     <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026: Clasificaciones</title>
-    <link rel="icon" href="mutimedia/favicon.png" type="image/x-icon" />
+    <link rel="icon" href="multimedia/favicon.png" type="image/x-icon" />
 
     <meta name="author" content="Telmo Carlos Cerdeño Arévalo" />
-    <meta name="description" content="clasificaciones.php" />
+    <meta name="description" content="Documento clasificaciones.php del proyecto LaVuelta2026" />
 
     <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
 
@@ -22,7 +29,7 @@
 
 <body>
    <header>
-        <h1><a href="./index.html">La Vuelta 2026</a></h1>
+        <h1><a href="./index.html">LaVuelta2026</a></h1>
 
         <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
 
@@ -42,11 +49,11 @@
     <div>
         <search aria-label="Buscador">
             <label for="busqueda">
-                <img src="mutimedia/buscador.png" height="16" width="16" alt="icono lupa" />
+                <img src="multimedia/buscador.png" height="16" width="16" alt="icono lupa" />
             </label>
             <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
         </search>
-        <img src="mutimedia/admin.png" height="16" width="16" alt="icono administrador" />
+        <img src="multimedia/admin.png" height="16" width="16" alt="icono administrador" />
         <a href="php/admin.php">Admin</a>
     </div>
     
@@ -59,7 +66,7 @@
    </nav>
 
    <main>
-       <h2>Clasificaciones</h2>
+       <?= $contenidoMain ?>
    </main>
     
    <footer>

@@ -39,7 +39,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
         <a href="../equipo.html">Equipo</a>
         <a href="../etapa.html">Etapa</a>
         <a href="../meteorologia.html">Meteorología</a>
-        <a href="clasificaciones.php">Clasificaciones</a>
+        <a href="../clasificaciones.php">Clasificaciones</a>
         <a href="../juegos.html">Juegos</a>
         <a href="../ayuda.html">Ayuda</a>
     </nav>
@@ -74,11 +74,11 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 </main>
 
 <footer>
-    <p>Profesores de SEW</p>
-    <address>
-        <a href="mailto:UOXXXXX@uniovi.es">UOXXXXX@uniovi.es</a>
-    </address>
-</footer>
+        <p>Telmo Carlos Cerdeño Arévalo</p>
+        <address>
+            <a href="mailto:UO311091@uniovi.es">UO311091@uniovi.es</a>
+        </address>
+    </footer>
 
 </body>
 </html>
