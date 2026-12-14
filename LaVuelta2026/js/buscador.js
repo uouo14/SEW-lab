@@ -49,9 +49,14 @@ class Buscador {
                 nodo = nodos.nextNode();
             }
 
-            resultados.forEach(function (nodo) {
-                var new_text = nodo.textContent.replaceAll(regexp, '<mark>$&</mark>');
-                nodo.parentElement.innerHTML = new_text;
+            resultados.forEach(function (node) {
+                const partes = node.textContent.split(new RegExp(`(${texto})`, 'gi'));
+                node.replaceWith(...partes.map((parte, indice) => {
+                    if (indice % 2 === 0) return document.createTextNode(parte);
+                    const marca = document.createElement('mark');
+                    marca.textContent = parte;
+                    return marca;
+                }));
             });
         }
     }

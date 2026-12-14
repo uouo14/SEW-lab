@@ -407,7 +407,7 @@ class Etapa {
         // Imágenes
         for (let i = 0; i < this.fotos.length; i++) {
             const img = document.createElement("img");
-            img.src = "multimedia/" + this.fotos[i];
+            img.src = this.fotos[i];
             img.alt = "Imagen de la etapa " + this.numero;
             section.appendChild(img);
         }
@@ -417,7 +417,7 @@ class Etapa {
             const video = document.createElement("video");
             video.setAttribute("controls", "");
             const source = document.createElement("source");
-            source.src = "multimedia/" + this.videos[i];
+            source.src = this.videos[i];
             source.type = "video/mp4";
             video.appendChild(source);
             section.appendChild(video);
@@ -428,7 +428,7 @@ class Etapa {
             const audio = document.createElement("audio");
             audio.setAttribute("controls", "");
             const source = document.createElement("source");
-            source.src = "multimedia/" + this.podcasts[i];
+            source.src = this.podcasts[i];
             source.type = "audio/mpeg";
             audio.appendChild(source);
             section.appendChild(audio);

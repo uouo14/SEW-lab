@@ -42,10 +42,8 @@ section:has(video + audio) {
 /* Especifidad: 003 */
 section:has(article + article) {
     display: grid;
-    grid-template-columns: repeat(4, 25fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 1em;
-    justify-items: center;
-    align-items: center;
 }
 
 /* Especifidad: 003 */
@@ -80,11 +78,17 @@ header {
 /* Especifidad: 001 */
 div:has(search) {
     grid-area: herramientas;
+    justify-self: end;
     display: flex;
     flex-direction: row;
-    justify-self: end;
     align-items: center;
     margin-right: 1vw;
+}
+
+search {
+    border: 1px solid var(--color-secundario);
+    padding: 0.5em;
+    margin: 0.5em;
 }
 
 /* Especifidad: 012 */
@@ -128,6 +132,16 @@ header > button {
     display: none;
 }
 
+/* Especifidad: 002 */
+section img {
+    flex: 3;
+}
+
+main > section > div {
+    height: 60vh;
+    width: 60vw;
+}
+
 /* ***************************************/
 /*           Responsive design           */
 /* ***************************************/
@@ -141,11 +155,11 @@ header > button {
     }
 
     /* Especifidad: 002 */
-    header > nav {
+    nav[aria-label="migas"], header > nav {
         display: none;
     }
 
-    /* Especifidad: 002 */
+    /* Especifidad: 011 */
     nav.abierto {
         display: flex;
         flex-direction: column;
@@ -154,13 +168,12 @@ header > button {
 
     /* Especifidad: 001 */
     section:has(article + article) {
-        grid-template-columns: repeat(2, 50fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Especifidad: 002 */
-    th, td {
-        padding: 0.5em 0.6em;
-        font-size: 0.9em;
+    main > section > div {
+        width: 100%;
+        height: 50vh;
     }
 }
 
@@ -173,18 +186,18 @@ header > button {
     }
 
     /* Especifidad: 002 */
-    header > nav {
+    header > nav, nav[aria-label="migas"] {
         display: none;
     }
 
-    /* Especifidad: 002 */
+    /* Especifidad: 011 */
     nav.abierto {
         display: flex;
         flex-direction: column;
         gap: 0.5em;
     }
 
-    /* Especifidad: 001 */
+    /* Especifidad: 001, 002 */
     header, div:has(search) {
         flex-direction: column;
         align-items: flex-start;
@@ -192,42 +205,8 @@ header > button {
     }
 
     /* Especifidad: 001 */
-    nav {
-        flex-direction: column;
-        gap: 0.3em;
-    }
-
-    /* Especifidad: 002 */
-    header nav a {
-        display: block;
-        padding: 0.5em;
-    }
-
-    /* Especifidad: 001 */
     section:has(article + article) {
         grid-template-columns: 1fr;
-    }
-
-    /* Especifidad: 001 */
-    table {
-        font-size: 0.85em;
-    }
-
-    /* Especifidad: 002 */
-    th, td {
-        padding: 0.4em 0.5em;
-    }
-
-    /* Especifidad: 001 */
-    input[type="number"],
-    input[type="date"],
-    select {
-        max-width: 100%;
-    }
-
-    /* Especifidad: 001 */
-    fieldset {
-        padding: 1em;
     }
 
     /* Especifidad: 001 */
@@ -241,37 +220,9 @@ header > button {
         width: 100%;
         height: auto;
     }
-}
 
-/* Especifidad: 002 */
-section img {
-    flex: 3;
-}
-
-/* ***************************************/
-/*        Mapa dinámico (Leaflet)        */
-/* ***************************************/
-
-/* Especifidad: 002 */
-main > div {
-    height: 500px;
-    width: 100%;
-    margin: 1em 0;
-}
-
-/* Tablet: 768px - 1024px */
-@media (max-width: 1024px) {
-    /* Especifidad: 002 */
-    main > div {
-        height: 400px;
-    }
-}
-
-/* Mobile: < 768px */
-@media (max-width: 768px) {
-    /* Especifidad: 002 */
-    main > div {
-        height: 300px;
+    main > section > div {
         width: 100%;
+        height: 40vh;
     }
 }

@@ -79,12 +79,12 @@ nav[aria-label="migas"] ol li a {
 
 /* Especifidad: 013 */
 nav[aria-label="migas"] ol li {
-    padding-left: 1vw;
+    padding-left: 0.6vw;
 }
 
 /* Especifidad: 023 */
 nav[aria-label="migas"] ol li:last-child {
-    font-size: 1.3em;
+    font-weight: bold;
 }
 
 /* Especifidad: 016 */
@@ -106,12 +106,6 @@ section:has(h3 + ul + picture) ul li:nth-child(4) {
 /* Especifidad: 011 */
 input[type="search"] {
     border: none;
-}
-
-search {
-    border: 1px solid var(--color-secundario);
-    padding: 0.5em;
-    margin: 0.5em;
 }
 
 /* ***************************************/
@@ -176,7 +170,6 @@ caption {
     color: var(--color-secundario);
     /*color de fondo heredado de body*/
     padding-bottom: 0.5em;
-    caption-side: top;
     text-align: left;
     white-space: nowrap;
 }
@@ -203,7 +196,6 @@ td {
 /* Especifidad: 001 */
 fieldset {
     border: 0.2em solid var(--color-secundario);
-    padding: 1.5em;
     margin: 1em 0;
 }
 
@@ -213,7 +205,6 @@ legend {
     font-size: 1.2em;
     color: var(--color-secundario);
     /*color de fondo heredado de body*/
-    padding: 0 0.5em;
 }
 
 /* Especifidad: 002 */
@@ -223,10 +214,7 @@ form p {
 
 /* Especifidad: 001 */
 label {
-    /* display: block; */
     font-weight: bold;
-    margin-bottom: 0.4em;
-    color: var(--color-negro);
 }
 
 /* Especifidad: 001 */
@@ -234,20 +222,10 @@ input[type="number"],
 input[type="date"],
 input[type="text"],
 select {
-    max-width: 100%;
     padding: 0.5em;
     border: 0.2em solid var(--color-secundario);
-    font-family: inherit;
-    font-size: 1em;
-    background-color: var(--color-blanco);
+    background-color: var(--color-blanco); /* para los de selección*/
     color: var(--color-negro);
-}
-
-/* Especifidad: 001 */
-input:focus,
-select:focus {
-    outline: 0.1em solid var(--color-primario);
-    outline-offset: 0.1em;
 }
 
 /* Especifidad: 001 */
@@ -266,10 +244,8 @@ button[type="submit"] {
     color: var(--color-blanco);
     border: none;
     padding: 0.8em 2em;
-    font-size: 1.1em;
     font-weight: bold;
     cursor: pointer;
-    margin-top: 1em;
 }
 
 /* Especifidad: 002 */
@@ -281,44 +257,14 @@ button[type="submit"]:hover {
 /*           Article cards               */
 /* ***************************************/
 
+section:has(article + article) {
+    margin-bottom: 1em;
+}
+
 /* Especifidad: 001 */
-article {
+section:has(article + article) article {
     border: 0.2em solid var(--color-secundario);
-    padding: 1em;
-    margin: 1em;
     text-align: center;
-    background-color: var(--color-blanco);
-}
-
-/* Especifidad: 002 */
-article h4 {
-    margin-top: 0;
-    margin-bottom: 0.5em;
-    color: var(--color-secundario);
-    /*color de fondo heredado de body*/
-}
-
-/* Especifidad: 003 */
-article h4 a {
-    color: var(--color-secundario);
-    /*color de fondo heredado de body*/
-    text-decoration: none;
-}
-
-/* Especifidad: 004 */
-article h4 a:hover {
-    text-decoration: underline;
-}
-
-/* Especifidad: 002 */
-article img {
-    margin-bottom: 0.5em;
-}
-
-/* Especifidad: 002 */
-article p {
-    margin: 0.3em;
-    font-size: 0.9em;
 }
 
 /* ***************************************/
@@ -342,9 +288,4 @@ figcaption {
     color: var(--color-negro);
     margin-top: 0.5em;
     font-size: 0.9em;
-}
-
-main>section>div {
-    height: 50vh;
-    width: 50vw;
 }

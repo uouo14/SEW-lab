@@ -37,7 +37,7 @@ class Team {
     }
 
     async leerEquipo() {
-        fetch("./mutimedia/lavuelta.json")
+        fetch("./js/lavuelta.json")
             .then(response => response.json())
             .then(data => {
                 var teamData = data.equipos.find(e => e.codigo_uci == "EFE");
@@ -68,7 +68,7 @@ class Team {
             article.appendChild(h4);
 
             let img = document.createElement("img");
-            img.src = "mutimedia/ciclista.png";
+            img.src = "multimedia/ciclista.png";
             img.alt = "Imagen del ciclista";
             img.width = 128;
             img.height = 128;
@@ -119,15 +119,11 @@ class Ciclista {
 var team = new Team("EF EDUCATION - EASYPOST", "EFE", "Estados Unidos");
 team.rellenarAtributos("Jonathan Vaughters", "UCI WorldTeam", "https://www.efprocycling.com/");
 
-function mostrarInformacion() {
-    var section = document.createElement("section");
-    var h3 = document.createElement("h3");
-    h3.textContent = team.datosBasicos() + " (" + team.getPais() + ")";
-    section.appendChild(h3);
-    h3.insertAdjacentHTML("afterend", team.getInformacionSecundaria());
-    document.querySelector("h2").insertAdjacentElement("afterend", section);
-    team.getPaginaWeb();
-    team.leerEquipo();
-}
-
-mostrarInformacion();
+var section = document.createElement("section");
+var h3 = document.createElement("h3");
+h3.textContent = team.datosBasicos() + " (" + team.getPais() + ")";
+section.appendChild(h3);
+h3.insertAdjacentHTML("afterend", team.getInformacionSecundaria());
+document.querySelector("h2").insertAdjacentElement("afterend", section);
+team.getPaginaWeb();
+team.leerEquipo();

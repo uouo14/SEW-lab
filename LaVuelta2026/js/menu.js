@@ -14,9 +14,7 @@ class Menu {
     }
 
     desplegar(event) {
-        this.menu.classList.toggle("abierto");
-
-        if (this.menu.classList.contains("abierto")) {
+        if (this.menu.classList.toggle("abierto")) {
             this.boton.textContent = "✕";
             this.boton.setAttribute("aria-expanded", "true");
         } else {
