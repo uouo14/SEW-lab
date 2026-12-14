@@ -92,13 +92,13 @@
         <bibliography-entry>entry1</bibliography-entry>
     </bibliography>
     <photo-galery>
-        <photo>test.png</photo>
+        <photo>multimedia/medio.png</photo>
     </photo-galery>
     <video-galery>
-        <video>test.mp4</video>
+        <video>multimedia/presentation_video.mp4</video>
     </video-galery>
     <podcast-galery>
-        <podcast>test.mp3</podcast>
+        <podcast>multimedia/podcast.mp3</podcast>
     </podcast-galery>
     <podium>
         <podium-winner>Edward Dunbar</podium-winner>

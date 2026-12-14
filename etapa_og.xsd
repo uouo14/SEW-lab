@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns="http://tempuri.org/etapa" elementFormDefault="qualified" targetNamespace="http://tempuri.org/etapa" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="etapa">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="track" />
+				<xs:element ref="date" />
+				<xs:element ref="winner" />
+				<xs:element ref="type" />
+				<xs:element ref="bibliography" />
+				<xs:element ref="photo-galery" />
+				<xs:element ref="video-galery" />
+				<xs:element ref="podcast-galery" />
+				<xs:element ref="podium" />
+				<xs:element ref="global-podium" />
+				<xs:element ref="team-podium" />
+			</xs:sequence>
+			<xs:attribute name="name" type="xs:string" use="required" />
+			<xs:attribute name="number" type="xs:string" use="required" />
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="track">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="length" />
+				<xs:element ref="height" />
+				<xs:element ref="start-point" />
+				<xs:element ref="end-point" />
+				<xs:element ref="route" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="length">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="units" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="height">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="units" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="start-point">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="city-name" />
+				<xs:element ref="point" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="end-point">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="city-name" />
+				<xs:element ref="point" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="route">
+		<xs:complexType>
+			<xs:choice minOccurs="0" maxOccurs="unbounded">
+				<xs:element ref="point" />
+				<xs:element minOccurs="0" maxOccurs="unbounded" ref="milestone" />
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="city-name" type="xs:string" />
+	<xs:element name="point">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="longitude" type="xs:string" use="required" />
+					<xs:attribute name="latitude" type="xs:string" use="required" />
+					<xs:attribute name="altitude" type="xs:string" use="required" />
+					<xs:attribute name="distance-to-start" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="milestone">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="point" />
+			</xs:sequence>
+			<xs:attribute name="type" type="xs:string" use="required" />
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="date">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="format" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="type" type="xs:string" />
+	<xs:element name="bibliography">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="bibliography-entry" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="bibliography-entry" type="xs:string" />
+	<xs:element name="photo-galery">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="photo" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="photo" type="xs:string" />
+	<xs:element name="video-galery">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="video" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="video" type="xs:string" />
+	<xs:element name="podcast-galery">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="podcast" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="podcast" type="xs:string" />
+	<xs:element name="winner">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="name" />
+				<xs:element ref="mean-speed" />
+				<xs:element ref="time" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="name" type="xs:string" />
+	<xs:element name="mean-speed">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="units" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="time">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="format" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="podium">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="podium-winner" />
+				<xs:element ref="podium-finisher" />
+				<xs:element ref="podium-finisher" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="global-podium">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="podium-winner" />
+				<xs:element ref="podium-finisher" />
+				<xs:element ref="podium-finisher" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="team-podium">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="podium-winner" />
+				<xs:element ref="podium-finisher" />
+				<xs:element ref="podium-finisher" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="podium-winner" type="xs:string" />
+	<xs:element name="podium-finisher">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="difference" type="xs:string" use="required" />
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
