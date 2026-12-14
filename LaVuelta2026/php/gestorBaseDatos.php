@@ -54,7 +54,7 @@ class GestorBaseDatos
     /* Lee y valida el contenido de un archivo .sql ubicado en la carpeta scripts-SQL */
     private function leerScriptSQL(string $nombreScript): string
     {
-        $ruta = "scripts-SQL/" . $nombreScript;
+        $ruta = __DIR__ . "/scripts-SQL/" . $nombreScript;
 
         if (!file_exists($ruta)) {
             throw new Exception("No se encuentra el archivo '$ruta'.");
@@ -579,6 +579,9 @@ class GestorBaseDatos
                 || $sentenciaPreparada->fetch() !== true) {
                 throw new Exception("No se pudo consultar la última etapa: " . $sentenciaPreparada->error);
             }
+
+            $sentenciaPreparada->close();
+            $sentenciaPreparada = null;
 
             if ($ultimaEtapa === null) {
                 return [

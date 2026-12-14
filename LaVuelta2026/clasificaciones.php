@@ -2,7 +2,7 @@
     declare(strict_types=1);
     require_once "php/ControladorClasificaciones.php";
     $controlador = new ControladorClasificaciones();
-    $contenidoMain = $controlador->getContenidoMain();
+    $contenidoMain = $controlador->obtenerContenidoMain();
 ?>
 
 <!DOCTYPE HTML>
