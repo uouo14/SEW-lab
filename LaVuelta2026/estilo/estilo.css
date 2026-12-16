@@ -257,14 +257,21 @@ button[type="submit"]:hover {
 /*           Article cards               */
 /* ***************************************/
 
-section:has(article + article) {
+/* Especifidad: 005 */
+section:has(article + article + article + article) {
     margin-bottom: 1em;
 }
 
-/* Especifidad: 001 */
-section:has(article + article) article {
+/* Especifidad: 006 */
+section:has(article + article + article + article) article {
     border: 0.2em solid var(--color-secundario);
     text-align: center;
+}
+
+/* Especifidad: 004 */
+section:has(article + article) article {
+    border: 0.2em solid var(--color-secundario);
+    padding: 1em;
 }
 
 /* ***************************************/

@@ -54,6 +54,7 @@ class GestorBaseDatos
     /* Lee y valida el contenido de un archivo .sql ubicado en la carpeta scripts-SQL */
     private function leerScriptSQL(string $nombreScript): string
     {
+        // Arreglo para clasificaciones.php (por Jaime)
         $ruta = __DIR__ . "/scripts-SQL/" . $nombreScript;
 
         if (!file_exists($ruta)) {
@@ -68,7 +69,7 @@ class GestorBaseDatos
         return $contenido;
     }
 
-    /* TODO: Crea la base de datos y todas sus tablas ejecutando el script SQL inicial */
+    /* Crea la base de datos y todas sus tablas ejecutando el script SQL inicial */
     /* Requiere control de excepciones y finally */
     public function crearBaseDatos(): string
     {
