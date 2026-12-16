@@ -1,6 +1,6 @@
 <?php
     declare(strict_types=1);
-    require_once "php/ControladorClasificaciones.php";
+    require_once "php/controladorClasificaciones.php";
     $controlador = new ControladorClasificaciones();
     $contenidoMain = $controlador->obtenerContenidoMain();
 ?>
