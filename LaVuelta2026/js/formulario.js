@@ -80,7 +80,7 @@ class Formulario {
 
         this.usuario = form.querySelector('input[name="name"]').value.trim();
 
-        const respuesta10 = form.querySelector('input[name="unevenness"]').value.trim();
+        const respuesta10 = form.querySelector('input[name="uneveness"]').value.trim();
         if (Math.abs(parseInt(respuesta10) - parseInt(this.respuestasCorrectas.pregunta10)) <= 200) {
             this.puntuacion++;
         }
